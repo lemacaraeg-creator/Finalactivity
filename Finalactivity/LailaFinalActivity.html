@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My PHP Activities</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 30px;
+            background: linear-gradient(135deg, #BAE0F3, #E6CCFF);
+            color: #333;
+        }
+
+        h2 {
+            color: #C71585;
+            border-bottom: 3px solid #BA55D3;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            font-weight: 800; /* FIX: stronger bold */
+        }
+
+        .box {
+            background: #ffffff;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .box:hover {
+            transform: scale(1.02);
+        }
+
+        .answer-text {
+            font-style: italic;
+            color: #444;
+            margin-bottom: 20px;
+            background: #fff;
+            padding: 10px;
+            border-left: 5px solid #C71585;
+            border-radius: 8px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 15px;
+            font-size: 28px;
+            font-weight: bold;
+            color: #fff;
+            background: linear-gradient(90deg, #C71585, #BA55D3);
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">💻 My PHP Activities</div>
+
+<?php
+
+echo "<h2><strong>Activity 1: Multiple Outputs</strong></h2>";
+echo "<div class='box'>
+        Name: Laila<br>
+        Course: BSIT
+      </div>";
+
+echo "<div class='answer-text'>
+        1. A semicolon ( ; ) is used to terminate a statement.<br>
+        2. Echo is faster than print because it does not return a value.
+      </div>";
+
+echo "<h2><strong>Activity 2: Multiple Outputs</strong></h2>";
+echo "<div class='box'>
+        Welcome!<br>
+        This is PHP.<br>
+        Enjoy coding!
+      </div>";
+
+echo "<h2><strong>Activity 3: Declaring Variables</strong></h2>";
+$name = "Laila";
+$age = 18;
+$course = "BSIT";
+
+echo "<div class='box'>
+        Name: $name<br>
+        Age: $age<br>
+        Course: $course
+      </div>";
+
+echo "<h2><strong>Activity 4: Variable Rules</strong></h2>";
+$num = 18;
+
+echo "<div class='box'>
+        The value of the variable is: $num
+      </div>";
+
+echo "<h2><strong>Activity 5: Arithmetic Operators</strong></h2>";
+$a = 10;
+$b = 3;
+
+echo "<div class='box'>
+        Addition: " . ($a + $b) . "<br>
+        Subtraction: " . ($a - $b) . "<br>
+        Multiplication: " . ($a * $b) . "<br>
+        Division: " . round($a / $b, 2) . "
+      </div>";
+
+echo "<h2><strong>Activity 6: Assignment Operators</strong></h2>";
+$x = 5;
+$x += 3;
+
+echo "<div class='box'>
+        Initial value: 5, after += 3 the result is: $x
+      </div>";
+
+echo "<h2><strong>Activity 7: Comparison Operators</strong></h2>";
+$a = 10;
+$b = 5;
+
+echo "<div class='box'>
+        Is $a > $b? "; var_dump($a > $b); echo "<br>
+        Is $a == $b? "; var_dump($a == $b);
+echo "</div>";
+
+echo "<h2><strong>Mini Project: Calculator</strong></h2>";
+$num1 = 8;
+$num2 = 4;
+
+echo "<div class='box'>
+        Numbers: $num1 and $num2<br><br>
+        Sum: " . ($num1 + $num2) . "<br>
+        Difference: " . ($num1 - $num2) . "<br>
+        Product: " . ($num1 * $num2) . "<br>
+        Quotient: " . ($num1 / $num2) . "
+      </div>";
+
+?>
+
+</body>
+</html>
